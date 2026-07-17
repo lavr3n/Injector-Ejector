@@ -3,7 +3,7 @@
 A DLL injector and ejector for Windows processes. Written in C++ using the Win32 API, with no external frameworks.
 
 <p align="center">
-  <img src="assets/preview.png" alt="App Preview" width="500"/>
+  <img src="preview.png" alt="App Preview" width="500"/>
 </p>
 
 ## Features
